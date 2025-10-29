@@ -1,0 +1,6 @@
+name,profile_url,skills,experience_years,education_level,raw_text
+Eduardo da Silva,https://www.linkedin.com/in/eduardo-da-silva-03a929219/,"python, pandas, sql, streamlit",4,graduação,"Desenvolvedora de dados com foco em ETL e dashboards. Experiência com Python, Pandas, SQL e Streamlit em projetos de BI."
+Lucas Bortoloti,https://www.linkedin.com/in/lucas-bortoloti/,"java, spring, docker, kubernetes",6,mestrado,"Engenheiro de software com 6 anos de experiência. Forte em Java/Spring, microsserviços, Docker/Kubernetes, com interesse em data engineering."
+Leonardo Reitz,https://www.linkedin.com/in/leonardo-reitz-723487244/,"python, scikit-learn, machine learning, sql",2,graduação,"Cientista de dados júnior, experiência com classificação e regressão, scikit-learn, notebooks e SQL."
+Martim Dietterle,https://www.linkedin.com/in/martim-dietterle/,"excel, power bi, sql",5,técnico,"Analista de dados com foco em Power BI e SQL, projetos de automação com Excel."
+Gustavo Kauan,https://www.linkedin.com/in/gustavo-kauan-storch-042595236/,"python, pandas, airflow, sql, dbt",3,graduação,"Data engineer com 3 anos. Pipelines com Airflow e dbt, forte em Python/Pandas/SQL, experiência em nuvem."
